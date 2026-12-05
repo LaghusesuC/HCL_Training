@@ -1,7 +1,5 @@
-// package com.hcl.assignment4;
-package Assignments.Assignment_4.src.test.java.com.hcl.assignment4;
+package com.hcl.assignment4;
 
-import Assignments.Assignment_4.src.main.java.com.hcl.assignment4.GradeCalculator;
 import org.junit.jupiter.api.Test;
 import java.util.List;
 import static org.junit.jupiter.api.Assertions.*;
