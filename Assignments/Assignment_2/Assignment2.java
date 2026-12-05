@@ -1,8 +1,13 @@
+package Assignments.Assignment_2;
+
 import java.util.List;
 import java.util.Optional;
 import java.util.stream.Collectors;
 
 public class Assignment2 {
+
+    public record Student(String id, String name, int marks) {
+    }
 
     public static void main(String[] args) {
         List<Student> students = List.of(

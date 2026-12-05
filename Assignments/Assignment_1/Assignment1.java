@@ -1,9 +1,14 @@
+package Assignments.Assignment_1;
+
 import java.util.List;
 import java.util.function.Consumer;
 import java.util.function.Function;
 import java.util.function.Predicate;
 
 public class Assignment1 {
+
+    public record Student(String id, String name, int marks) {
+    }
 
     public static void main(String[] args) {
         List<Student> students = List.of(
