@@ -30,7 +30,7 @@ public class Assignment1 {
                 Function<Student, String> toDisplay = s -> String.format("%s | %-8s | Marks: %3d", s.id(), s.name(),
                                 s.marks());
 
-                // 3. Consumer: print each formatted result
+                // 3. Consumer: print each formatted results
                 Consumer<String> printLine = System.out::println;
 
                 System.out.println("=== Assignment 1: Passed Students (Marks >= 50) ===");
