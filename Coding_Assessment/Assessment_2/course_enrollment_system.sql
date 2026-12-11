@@ -1,5 +1,5 @@
 -- ============================================================================
--- Assessment 2: Online Course Enrollment and Analytics Management System
+-- Assessment 2: Online Course Enrollment and Analytics Management Systems
 -- ============================================================================
 
 CREATE DATABASE IF NOT EXISTS course_enrollment_db;
