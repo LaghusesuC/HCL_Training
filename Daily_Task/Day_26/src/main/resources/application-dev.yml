@@ -1,0 +1,8 @@
+server:
+  port: 8081
+
+app:
+  info:
+    name: HCL Training App (DEV)
+    environment: development
+    support-email: dev-support@hcl.com
