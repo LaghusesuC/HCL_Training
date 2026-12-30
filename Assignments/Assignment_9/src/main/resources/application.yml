@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: logging-and-monitoring
+
+logging:
+  level:
+    root: INFO
+    com.hcl.assignment9: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%X{correlationId:-none}] %logger{36} - %msg%n"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
